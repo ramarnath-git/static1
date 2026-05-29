@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azure Table Bistro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav-bar">
+      <div class="logo">Azure Table Bistro</div>
+      <ul class="nav-links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menus</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Fine dining in a warm atmosphere</p>
+      <h1>Fresh local flavors, crafted with love.</h1>
+      <p>Join us at Azure Table Bistro for seasonal plates, handcrafted cocktails, and a weekend brunch you won't forget.</p>
+      <a class="btn" href="#menu">View Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="section-intro">
+        <span>About Us</span>
+        <h2>Where every meal feels like a special occasion</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>Our story</h3>
+          <p>Azure Table Bistro was born from a love of fresh ingredients and thoughtful hospitality. Founded in 2024, our restaurant blends modern American cuisine with a cozy neighborhood vibe.</p>
+        </div>
+        <div>
+          <h3>Why choose us</h3>
+          <p>From scratch-made pasta to wood-fired entrees, we focus on seasonal produce and elevated comfort dishes served by a friendly, attentive team.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="section-intro">
+        <span>Menus</span>
+        <h2>Explore our curated menu selections</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <h3>Starters</h3>
+          <ul>
+            <li><strong>Heirloom Tomato Bruschetta</strong><span>$12</span><p>Charred sourdough, basil, balsamic glaze.</p></li>
+            <li><strong>Smoked Salmon Tartare</strong><span>$16</span><p>Citrus aioli, crispy capers, avocado.</p></li>
+            <li><strong>Roasted Beet Salad</strong><span>$13</span><p>Goat cheese, candied walnuts, arugula.</p></li>
+          </ul>
+        </article>
+        <article class="menu-card">
+          <h3>Main Courses</h3>
+          <ul>
+            <li><strong>Pan-Seared Salmon</strong><span>$28</span><p>Herb risotto, lemon beurre blanc.</p></li>
+            <li><strong>Wild Mushroom Ravioli</strong><span>$24</span><p>Truffle cream, shaved parmesan.</p></li>
+            <li><strong>Grass-Fed Ribeye</strong><span>$34</span><p>Garlic mashed potatoes, seasonal greens.</p></li>
+          </ul>
+        </article>
+        <article class="menu-card">
+          <h3>Signature Treats</h3>
+          <ul>
+            <li><strong>Chocolate Olive Oil Cake</strong><span>$10</span><p>Sea salt caramel, whipped cream.</p></li>
+            <li><strong>Lavender Lemon Tart</strong><span>$9</span><p>Fresh berries, citrus glaze.</p></li>
+            <li><strong>Espresso Affogato</strong><span>$8</span><p>Vanilla gelato, dark espresso.</p></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-intro">
+        <span>Contact Us</span>
+        <h2>Reserve a table or send a message</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <h3>Visit Azure Table Bistro</h3>
+          <p>123 Harbor Lane<br />Riverview, CA 94000</p>
+          <p><strong>Phone:</strong> (555) 123-7890<br /><strong>Email:</strong> hello@azuretablebistro.com</p>
+          <p>Open daily from 11:30 AM to 10:00 PM.</p>
+        </div>
+        <form class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us about your reservation or request" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Azure Table Bistro. Crafted with care for unforgettable dining.</p>
+  </footer>
+</body>
+</html>

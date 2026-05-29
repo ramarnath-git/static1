@@ -1,0 +1,1 @@
+# Azure Table Bistro\n\nA static restaurant website created with an About Us section, Menus section, and Contact Us section.\n\nFiles included:\n- index.html\n- styles.css\n\nOpen index.html in a browser to view the site.
